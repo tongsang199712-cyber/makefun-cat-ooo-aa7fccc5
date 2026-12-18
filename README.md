@@ -8,7 +8,7 @@ Entry for the [make.fun Cat's Out-of-Office bounty](https://make.fun/bounty/u-ge
 
 The entry line:
 
-> My human is on vacation, so I'm covering his job: sitting in his chair, staring at your email, and doing absolutely none of it.
+> Out of office: my human is on vacation, so I'm in charge now. Your email will be stalked, pounced on, and left dead on the hallway rug as a gift. You're welcome.
 
 ## Run
 
